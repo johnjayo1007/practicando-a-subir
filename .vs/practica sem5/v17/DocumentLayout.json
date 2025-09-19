@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\practica\\practica sem5\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5AF54BC4-B897-47E9-8919-87C420A0115B}|practica sema5 py\\practica sema5 py.pyproj|C:\\practica\\practica sem5\\practica sema5 py\\practica_sema5_py.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AF54BC4-B897-47E9-8919-87C420A0115B}|practica sema5 py\\practica sema5 py.pyproj|solutionrelative:practica sema5 py\\practica_sema5_py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8104DDAD-C995-41D3-BCE5-D5DDF5D62749}|practica sem5\\practica sem5.csproj|c:\\practica\\practica sem5\\practica sem5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8104DDAD-C995-41D3-BCE5-D5DDF5D62749}|practica sem5\\practica sem5.csproj|solutionrelative:practica sem5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,15 +26,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\practica\\practica sem5\\practica sem5\\Program.cs",
               "RelativeDocumentMoniker": "practica sem5\\Program.cs",
               "ToolTip": "C:\\practica\\practica sem5\\practica sem5\\Program.cs",
               "RelativeToolTip": "practica sem5\\Program.cs",
-              "ViewState": "AgIAAKkAAAAAmJmZmRkVwMMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAACAm5mZmRkuwLsAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-18T16:08:09.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "practica_sema5_py.py",
+              "DocumentMoniker": "C:\\practica\\practica sem5\\practica sema5 py\\practica_sema5_py.py",
+              "RelativeDocumentMoniker": "practica sema5 py\\practica_sema5_py.py",
+              "ToolTip": "C:\\practica\\practica sem5\\practica sema5 py\\practica_sema5_py.py",
+              "RelativeToolTip": "practica sema5 py\\practica_sema5_py.py",
+              "ViewState": "AgIAAGAAAAAAsMzMzMwHwJcAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANASURBVEhLtZVPaBxlGMZ/s7uTNazZMW3Y/BGxRFOkWsQU3VAPxoJ6KiKIItJDwTnkomhhK\u002BRg7En3losHFwlBRDx5KGgPHhQruhKaUChaiCbWuNrGtttunN3Z\u002Bb7v9TCb7GTI6HrwgZf55nln3ud9n\u002B9jBv5PiIgV51zXlTj3L3i0Uqksxclt7CkwPz8fp/fE7Oxs4Pv\u002BlSAIXq5UKtV4HiAVJ/4LHMexS6XSPtu2P3JdtxjP808C1Wo1MaIoFAqDEZEju5J7wXVd8Tyvp5ibm9tZr62t3ZiZmVl1Xfe\u002BaL3ECXpFuVymXC6zuLg4mE6nR4DD0XwmehNF3IooisXQ7lKptItfWFhYWllZ2cUlTlAsFveMqakpbNvG0xYb9TbrN1rcbBoymQyO42TjdRInSMJtz\u002Bedcz\u002Bwvnkbr\u002BmjlUKrgOF8ljMvPP3I8vKyHX0\u002BcYL4ydmO9bpif86m/OJkp3gYv27e4uzSL9np6emD0TqJAnFrtsMY4Zsff\u002BfUh99itMZoFV6VYstrMTAwcGe0TqIAgNYarTVWKsXSlS0\u002B/r7GhbU/efLQCEcPFnjq8Bh2GrRWaK0xxvDEZP1NaXwuElw7LyL7Evcgeorq\u002BQk\u002B\u002BHJ1x\u002B\u002BuNeHadO6NGPC\u002BDl9qXXqcoVNvJU4QteXcxVqny7DT7rrLGa2YGAYQ0C1oXQZ19dlEgSg2NhuYTqdGKdJiODCUY3w4z/hInvtHHZ47Os5LR34C5YFugvagXbs38WsatejdaoAKArQKuHuwn/dP\u002BPTLatgthNegBmoLjA\u002BmDdqHkdPJmxy1aCyfxXSsmDmWoz/4CtRvoGoQbID/MwS3Op03u1P03XMzUSCKYw\u002BN7mymc4fqJkwQWqE6haPr7ATYo5/2ZBFAM3\u002BA2vUGxx9uUpBPQgtMG/oOgZUFUeGHIZUD0nDXM9fIDD2WKBBHKpXCsiz6zGW4/l5Y3Pig2yAajECuCGOn3wbOA1XLsho9WQRgjEFrjZCWrtcdW/a/AkMnIdUPgGVZX1iW1SDpnxznonjj9dcuPVD47kHqn4Ui21PkJglGz7TtrPO8ZVln4\u002B/1DBFJi8irohor8tdFJVsXRNp/rItIVUROiMjx6PN/A\u002BOzH72MzdOgAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-09-19T16:52:38.797Z",
               "EditorCaption": ""
             }
           ]
